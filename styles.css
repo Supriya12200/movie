@@ -1,0 +1,102 @@
+:root {
+  color: #17352b;
+  background: #f3f6f1;
+  font-family: "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+main {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+.booking-card {
+  width: min(100%, 34rem);
+  padding: 2.5rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 1rem 3rem rgb(23 53 43 / 10%);
+}
+
+.eyebrow {
+  color: #597866;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 7vw, 3rem);
+}
+
+.booking-card > p:not(.eyebrow) {
+  color: #597866;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+label {
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  min-height: 2.8rem;
+  border: 1px solid #c8d5cc;
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  font: inherit;
+}
+
+.date-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+button {
+  border: 0;
+  background: #1d6449;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #154d37;
+}
+
+#booking-message {
+  min-height: 1.5rem;
+  color: #1d6449;
+  font-weight: 600;
+}
+
+@media (max-width: 28rem) {
+  .booking-card {
+    padding: 1.5rem;
+  }
+
+  .date-fields {
+    grid-template-columns: 1fr;
+  }
+}

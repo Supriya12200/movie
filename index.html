@@ -4,11 +4,45 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Hotel Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
   </head>
   <body>
     <main>
-      <h1>Hotel Booking</h1>
-      <p>Find a room for your next trip.</p>
+      <section class="booking-card" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR NEXT GETAWAY</p>
+        <h1 id="page-title">Book your stay</h1>
+        <p>Plan a comfortable stay at a place you'll love.</p>
+
+        <form id="booking-form">
+          <label>
+            Full name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <div class="date-fields">
+            <label>
+              Check-in
+              <input name="checkin" type="date" required>
+            </label>
+            <label>
+              Check-out
+              <input name="checkout" type="date" required>
+            </label>
+          </div>
+          <label>
+            Guests
+            <select name="guests">
+              <option value="1">1 guest</option>
+              <option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+            </select>
+          </label>
+          <button type="submit">Check availability</button>
+        </form>
+
+        <p id="booking-message" role="status" aria-live="polite"></p>
+      </section>
     </main>
   </body>
 </html>
